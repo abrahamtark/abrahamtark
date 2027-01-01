@@ -1,4 +1,3 @@
-baseURL = 'https://example.com/'
 title = 'abrahamtark'
 theme = 'hugo-theme-kami'
 defaultContentLanguage = 'pt'
@@ -8,9 +7,6 @@ defaultContentLanguage = 'pt'
 
 [params.author]
   name = 'Sérgio Castro'
-
-[taxonomies]
-  tag = 'tags'
 
 [[menus.main]]
   name = 'Home'
