@@ -1,5 +1,5 @@
 +++
-title = 'Primeiro post'
+title = 'Singularidade'
 date = 2026-12-31
 draft = false
 +++
