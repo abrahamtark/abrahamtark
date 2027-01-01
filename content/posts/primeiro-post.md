@@ -4,7 +4,7 @@ date = 2026-12-31
 draft = false
 +++
 
-A ideia de Singularidade projetada por Raymond Kurzweill avança na direção da inércia cognitiva que liberta o Lavrador do seu Arado e reduz o número de braços disponíveis à evolução natural do ser pensante. Comprovamos, a cada passo, a força do argumento de John Searle - o Homem, isolado no Quarto Chinês, é já um autómato condicionado pela manipulação de símbolos e regras formais: perguntamos, lemos as regras e seguimos as instruções.
+A ideia de **Singularidade** projetada por Raymond Kurzweill avança na direção da inércia cognitiva que liberta o Lavrador do seu Arado e reduz o número de braços disponíveis à evolução natural do ser pensante. Comprovamos, a cada passo, a força do argumento de John Searle - o Homem, isolado no Quarto Chinês, é já um autómato condicionado pela manipulação de símbolos e regras formais: perguntamos, lemos as regras e seguimos as instruções.
 
 A  ideia de redenção tecnológica centrada no transumanismo desvia a atenção do essencial: a discussão centra-se em torno da manipulação ao invés da autenticidade, a existência parece ficar pré-orientada e a mediação técnica ultrapassa a volúpia criativa.
 Cuidado, pois, Lavrador, com a comodidade.
